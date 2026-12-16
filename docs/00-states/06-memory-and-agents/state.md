@@ -5,7 +5,7 @@ theme: Память (brain) как основа стройки + агентск�
 status: active
 owner: jenya.stasik@gmail.com
 opened: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-16
 agents: [чат «Память и агенты» — топик [ff_future], папка этого репо после /bind]
 plans: [analyses/2026-12-14-roadmap/]
 ---
@@ -34,6 +34,7 @@ plans: [analyses/2026-12-14-roadmap/]
 | **итог ночи: память + управление агентами** | `analyses/2026-12-14-deep-waves/cross/FINAL.md` (свод треков `mem/SYNTHESIS.md`, `agt/SYNTHESIS.md`; дебаты `*/debates/`; упущенное `*/GAPS.md`) |
 | **итог честно: что получили, что взять, как запустить** | `RESULT-2026-12-15.md` · решения `decisions/` (01 — бюджет гибкий, его слово №8) · рецепт волн `recipes/` |
 | **шаг 2 (шлюз): что произойдёт, что нужно от вас** | `analyses/2026-12-15-step2-prep/PLAN-what-happens.md` (+ контекст, A/B/C «как понял», ответы главного) |
+| **проба памяти + проект коммуникации и поиска (16.12)** | `analyses/2026-12-16-probe-and-design/SYNTHESIS.md` (проба `probe/`, проекты `design/A·B·C`); CLI-обвязка — worktree `/srv/apps/ff-core-probe` |
 | журнал входов/выходов | `log.md` |
 
 ## Факты (14.12)
